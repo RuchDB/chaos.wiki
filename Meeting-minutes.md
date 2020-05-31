@@ -1,1 +1,5 @@
-Welcome to the chaos wiki!
+## Meeting minutes
+
+### Week (2020.05.25-2020.05.31)
+
+* 
