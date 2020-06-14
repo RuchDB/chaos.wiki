@@ -1,5 +1,24 @@
 ## Meeting minutes
 
+### Week (2020.06.01-2020.06.14) #2
+* 进度
+  * network：50%
+  * protocol：50%
+  * engine：80%
+* 规划
+  * network：最后一周补全进度
+  * protocol：完成invoker，测试，API文档
+  * engine：联调，测试，API文档
+* 技术分享
+  * Peter：通过单元测试了解怎么用
+  * Sora：通过简单demo了解怎么实现
+  * Little：example + 填空题
+* 总结
+  * Sora：项目有推动的迹象
+* 备注
+  * 只要编译通过，就可以提交推送
+  * 需要代码推送上去后，直观地看出整体进度
+
 ### Week (2020.05.25-2020.05.31) #1
 
 * 设立mile stone1的目标，完成基本的 cache
